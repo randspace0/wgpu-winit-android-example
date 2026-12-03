@@ -1,7 +1,7 @@
 [package]
 name = "wgpu_android"
 version = "0.1.0"
-authors = ["msiglreith <m.siglreith@gmail.com>", "Andra Antariksa <andra.antariksa@gmail.com>"]
+authors = ["msiglreith <m.siglreith@gmail.com>", "Andra Antariksa <randspace0@protonmail.me>"]
 edition = "2018"
 resolver = "2"
 
